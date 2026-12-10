@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confere Antes: confira o código Pix antes de pagar</title>
+  <meta name="description" content="Extensão gratuita para Chrome e Brave que confere um código Pix ou QR Code antes de pagar: recebedor, valor, tipo de chave e sinais de golpe. Nada sai do seu computador.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="icon.png" alt="">
+    <a href="./">Confere Antes</a>
+    <nav><a href="#como">Como funciona</a><a href="privacidade.html">Privacidade</a></nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Confira o código Pix antes de pagar.</h1>
+      <p class="lead">O Confere Antes lê o Pix "copia e cola" ou o QR Code da página e mostra quem vai receber, o valor e os sinais de golpe mais comuns. Tudo no seu navegador, sem cadastro.</p>
+      <a class="btn" id="instalar" href="https://chromewebstore.google.com/search/Confere%20Antes">Instalar no Chrome ou Brave</a>
+      <p class="note">Gratuito. Sem anúncios. Nenhum dado sai do seu computador.</p>
+    </div>
+    <img class="shot" src="exemplo.png" alt="Exemplo: a extensão avisa 'Não pague' porque o valor do código (R$ 1.490,00) é diferente do total da página (R$ 149,90).">
+  </div>
+
+  <section id="como">
+    <h2>O que ele confere</h2>
+    <div class="cards">
+      <div class="card"><h3>⛔ Código alterado</h3><p>O número de conferência (CRC) não bate: o código foi mexido ou cortado.</p></div>
+      <div class="card"><h3>⛔ Valor trocado</h3><p>O valor dentro do código é diferente do total mostrado na página.</p></div>
+      <div class="card"><h3>⚠️ Chave pessoal em loja</h3><p>Um site de loja pedindo Pix para um CPF, telefone ou e-mail pessoal.</p></div>
+      <div class="card"><h3>⚠️ Nome diferente do site</h3><p>O recebedor não tem nada a ver com o endereço ou o nome da loja.</p></div>
+      <div class="card"><h3>⚠️ Pix Automático</h3><p>O código pede autorização para cobranças recorrentes.</p></div>
+      <div class="card"><h3>ℹ️ Quem gerou a cobrança</h3><p>Em Pix dinâmico, mostra o endereço do banco ou do intermediador que gerou o código.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como usar</h2>
+    <table>
+      <tr><th>Onde</th><th>O que fazer</th></tr>
+      <tr><td>Ícone da extensão</td><td>Cole o código e clique em <b>Conferir código</b>, ou clique em <b>Verificar esta página</b> para ler o texto e os QR Codes visíveis na tela.</td></tr>
+      <tr><td>Botão direito numa imagem</td><td><b>Conferir este QR Code Pix</b></td></tr>
+      <tr><td>Botão direito num texto selecionado</td><td><b>Conferir este código Pix</b></td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="warn-box">
+      <b>Importante:</b> a extensão aponta incoerências, mas não confirma quem é o dono da chave. Só o seu banco faz isso. Antes de confirmar o pagamento, confira se o nome que aparece no app do banco é o mesmo que você esperava.
+    </div>
+  </section>
+
+  <section>
+    <h2>Privacidade</h2>
+    <p>Não há servidor, conta, cookies nem análise de uso. A extensão só lê a página quando você clica nela, e essa leitura fica apenas na memória enquanto o resultado está aberto. <a href="privacidade.html">Leia a política de privacidade</a>.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    Confere Antes é um projeto independente, sem ligação com o Banco Central do Brasil nem com bancos. Pix é marca do Banco Central do Brasil.
+    · <a href="privacidade.html">Privacidade</a>
+    · <a href="https://github.com/yjdutra/confere-antes/issues">Contato</a>
+  </div>
+</footer>
+</body>
+</html>
